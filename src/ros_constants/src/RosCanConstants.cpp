@@ -12,7 +12,7 @@ const std::string RosCanConstants::RosTopics::can_manipulator_ctl = "/CAN/TX/man
 const std::string RosCanConstants::RosTopics::can_sampler_status = "/CAN/RX/sampler_status";
 const std::string RosCanConstants::RosTopics::can_battery_info = "/CAN/RX/battery_info";
 const std::string RosCanConstants::RosTopics::can_calibration_motor_command = "/CAN/TX/calibration_motor_command";
-const std::string RosCanConstants::RosTopics::can_rover_orientation = "/CAN/RX/rover_orientation";
+const std::string RosCanConstants::RosTopics::can_imu_orientation = "/CAN/RX/imu_orientation";
 
 
 const std::string RosCanConstants::RosTopics::mqtt_rover_status = "/MQTT/RoverStatus";
